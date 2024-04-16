@@ -1,5 +1,5 @@
 # About
-I'll be talking on the more technical side on swap
+I'll be talking on the defaults on choosing partition sizes
 
 ## Choosing Boot
 
